@@ -1,0 +1,439 @@
+:root {
+  --ngo-red: #ab0302;
+  --font: "Roboto", Sans-serif;
+
+}
+
+.hero-section {
+  position: relative;
+  height: 100vh;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Video */
+.hero-video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -2;
+}
+
+/* Dark overlay */
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: -1;
+}
+
+/* Content */
+.hero-content {
+  color: #fff;
+  text-align: center;
+  z-index: 1;
+}
+
+.content-section {
+  padding-top: 80px;
+  /* Space above and below the section */
+  padding-right: 20px;
+  padding-left: 20px;
+  background-color: #ffffff;
+  display: flex;
+  justify-content: center;
+}
+
+.container {
+  width: 100%;
+}
+
+.centered-content {
+  text-align: center;
+  /* Centers text and inline elements */
+}
+
+.main-image {
+  max-width: 100%;
+  /* Responsive width */
+  height: auto;
+  border-radius: 8px;
+  /* Optional: adds rounded corners */
+  margin-bottom: 30px;
+  /* Space between image and text */
+}
+
+.centered-content h2 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  color: #7a7a7a;
+}
+
+.centered-content p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: #7a7a7a;
+}
+
+/* Styling the card container */
+.campaign-card {
+  transition: transform 0.3s ease;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.campaign-card:hover {
+  transform: translateY(-5px);
+}
+
+/* Matching the image aspect ratio */
+.campaign-img-wrapper {
+  width: 100%;
+  overflow: hidden;
+  margin-bottom: 15px;
+}
+
+.campaign-img-wrapper img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+/* Typography matching the image */
+.campaign-title {
+  font-size: 1rem;
+  color: #666;
+  font-weight: 500;
+  margin-bottom: 20px;
+  line-height: 1.4;
+  min-height: 3em;
+  /* Keeps buttons aligned */
+}
+
+/* The "Donate Now" button style */
+.btn-donate {
+  border: 1px solid #8b2323;
+  /* Dark reddish color from the image */
+  color: #ab0302;
+  background-color: transparent;
+  padding: 8px 25px;
+  border-radius: 4px;
+  font-weight: 500;
+  text-transform: capitalize;
+}
+
+.btn-donate:hover {
+  background-color: #ab0302;
+  color: #fff;
+}
+
+.activity-section {
+  padding: 40px 0;
+  background-color: #ab0302;
+  /* red background */
+}
+
+.container {
+  text-align: center;
+  /* center content */
+}
+
+.activity-title {
+  color: #fff;
+  font-size: 64px;
+  font-weight: 600;
+  margin-bottom: 30px;
+}
+
+.main-image {
+  max-width: 100%;
+  height: auto;
+  border-radius: 0;
+  /* straight corners */
+}
+
+/* courses-section */
+
+.offer-list li {
+  position: relative;
+  padding-left: 20px;
+  margin-bottom: 8px;
+}
+
+.text-danger {
+  color: #ab0302 !important;
+}
+
+/* Custom Bullet points */
+.offer-list li::before {
+  content: "•";
+  color: #ab0302;
+  font-weight: bold;
+  display: inline-block;
+  width: 1em;
+  margin-left: -1em;
+}
+
+.course-section strong {
+  color: #000;
+}
+
+.course-btn .enroll-btn {
+  background-color: #ab0302 !important;
+  border: none;
+  border-radius: 4px;
+  position: relative;
+  width: 200px;
+  height: 45px;
+
+  display: flex;              /* 👈 IMPORTANT */
+  align-items: center;
+  justify-content: center;
+
+  overflow: hidden;
+  transition: transform 0.2s, background-color 0.2s;
+}
+
+/* Dono texts ek jagah overlap honge */
+.enroll-btn span {
+  position: absolute;
+  color: #fff;
+  transition: opacity 0.25s ease, transform 0.25s ease;
+}
+
+/* Default visible */
+.default-text {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Hover text hidden initially */
+.hover-text {
+  opacity: 0;
+  transform: translateY(10px);
+}
+
+/* Hover effect */
+.enroll-btn:hover {
+  transform: scale(1.05);
+}
+
+.enroll-btn:hover .default-text {
+  opacity: 0;
+  transform: translateY(-10px);
+}
+
+.enroll-btn:hover .hover-text {
+  opacity: 1;
+  transform: translateY(0);
+  font-size: 20px;
+  letter-spacing: 2px;
+}
+
+/* Floating Donate Tab */
+.donate-sidebar {
+  position: fixed;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%) rotate(-90deg);
+  transform-origin: right bottom;
+  background-color: #b30000;
+  color: white;
+  padding: 10px 25px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  border-radius: 8px 8px 0 0;
+  cursor: pointer;
+  z-index: 1000;
+}
+
+
+/* Responsive Image styling */
+/* .image-container img {
+  border: 1px solid #ddd;
+  height: 45vh;
+} */
+
+.gallery-container {
+  display: flex;
+  width: 100%;
+  height: 350px;
+  margin: 0;
+}
+
+.card {
+  position: relative;
+  flex: 1;
+  border-radius: 0;
+  overflow: hidden;
+  cursor: pointer;
+  transition:
+    flex 0.6s ease,
+    transform 0.3s ease;
+  /* box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2); */
+}
+
+.card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 0;
+  transition: transform 0.6s ease;
+}
+
+/* Hover karne par image badi hogi */
+.card:hover {
+  flex: 2.2;
+}
+
+.card:hover img {
+  transform: none;
+}
+
+/* Info Overlay */
+.info {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  padding: 20px;
+  background: linear-gradient(transparent, rgba(0, 0, 0, 0.8));
+  color: white;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+  pointer-events: none;
+}
+
+.card:hover .info {
+  opacity: 1;
+}
+
+.info h3 {
+  margin: 0;
+  font-size: 24px;
+}
+
+.info p {
+  margin: 5px 0 0;
+  font-size: 14px;
+}
+
+
+.button-row {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.button-row .btn {
+  background-color: #ab0302;
+  border: none;
+  border-radius: 2px;
+  width: 200px;
+  height: 45px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  text-decoration: none;
+  transition: background-color 0.2s;
+}
+
+
+.btn:hover {
+  background-color: #8b0000;
+}
+
+
+
+.impact-section {
+  position: relative;
+  padding: 100px 0;
+  background-image: url('../img/awd-web-stats.webp');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  color: #fff;
+  text-align: center;
+  overflow: hidden;
+}
+
+/* Dark overlay (background only) */
+.impact-section .overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(17, 9, 9, 0.55);
+  z-index: 1;
+}
+
+/* Content always above overlay */
+.impact-section .container,
+.impact-section .container-fluid {
+  position: relative;
+  z-index: 2;
+}
+
+/* Section title */
+.section-title {
+  font-size: 3.5rem;
+  font-weight: 800;
+  margin-bottom: 50px;
+  text-transform: capitalize;
+}
+
+/* Grid layout */
+.impact-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 60px 20px;
+}
+
+/* Numbers wrapper */
+.num-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 3.5rem;
+  font-weight: 900;
+  line-height: 1;
+  color: #ff0200;
+  opacity: 1;
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.6);
+}
+
+/* Optional spacing */
+.num-wrapper .plus,
+.num-wrapper .currency {
+  margin-left: 2px;
+}
+
+/* Labels */
+.label {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-top: 10px;
+  color: #ffffff;
+  opacity: 0.95;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .impact-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .section-title {
+    font-size: 2.5rem;
+  }
+
+  .num-wrapper {
+    font-size: 2.5rem;
+  }
+}
+
