@@ -1,0 +1,81 @@
+:root {
+    --primary-red: #ab0303;
+}
+
+body {
+    background-color: #ab0303;
+    color: #333;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.main-card {
+    max-width: 170vh;
+    margin: -50px auto 0;
+    background-color: #fff;
+    position: relative;
+    z-index: 10;
+    color: #414141;
+
+    border: none;
+    outline: none;
+    box-shadow: none;
+
+    overflow: hidden; /* 👈 images bahar nahi jayengi */
+}
+
+.main-card h1 {
+    border-left: 4px solid var(--primary-red);
+    padding-left: 15px;
+}
+
+.hero-section {
+    height: 500px;
+    background: url('../img/newspaper/media-headera-bg.jpg') center/cover no-repeat;
+}
+
+.img-vertical {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+
+    flex-wrap: wrap; /* 👈 zyada images ho to next line */
+    gap: 30px;
+}
+
+.img-vertical img {
+    width: 140px;
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+.news-vertical {
+    display: flex;
+    justify-content: space-between;
+
+    flex-wrap: wrap; /* 👈 safe for unlimited images */
+    gap: 20px;
+
+    width: 100%;
+}
+
+.news-vertical img {
+    width: calc(33.333% - 14px);
+    max-width: 100%;
+    height: auto;
+
+    object-fit: cover;
+}
+
+@media (max-width: 768px) {
+
+    .img-vertical img {
+        width: 120px;
+    }
+
+    .news-vertical img {
+        width: 100%; /* 👈 mobile me ek image per row */
+    }
+}
